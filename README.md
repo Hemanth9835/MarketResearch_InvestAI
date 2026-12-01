@@ -1,4 +1,4 @@
-# NIFTY Research Pilot
+# MarketReserach
 
 Three small Python agents, one Streamlit app. There is no agent framework or generated code execution: the agent classes call each other through ordinary data structures.
 
